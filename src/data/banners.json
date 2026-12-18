@@ -1,5 +1,165 @@
 [
  {
+  "id": "2026-12-26-ozbound-ancient-summoning",
+  "name": "Ozbound Ancient Summoning: Dorothy Gale (collab)",
+  "start": "2026-12-26",
+  "end": "2027-01-10",
+  "pools": [
+   "ancient"
+  ],
+  "rate": "20x",
+  "heroes": [],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Wonderful Wizard of Oz collaboration (announced officially on 16 December). Featured hero: Dorothy Gale, a new collab hero not yet in the site's data. Dates are from a tracker and not confirmed.",
+   "fr": "Collaboration Le Magicien d'Oz (annoncée officiellement le 16 décembre). Héroïne mise en avant : Dorothy Gale, nouvelle héroïne de collaboration pas encore dans les données du site. Dates relevées sur un site de suivi, non confirmées."
+  }
+ },
+ {
+  "id": "2026-12-25-emerald-vow-summoning",
+  "name": "Emerald Vow Summoning: Cowardly Lion & Tin Woodman (collab)",
+  "start": "2026-12-25",
+  "end": "2026-12-31",
+  "pools": [
+   "spirits",
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Wonderful Wizard of Oz collaboration (announced officially on 16 December). Featured heroes: Cowardly Lion and Tin Woodman, new collab heroes not yet in the site's data. Dates are from a tracker and not confirmed.",
+   "fr": "Collaboration Le Magicien d'Oz (annoncée officiellement le 16 décembre). Héros mis en avant : le Lion peureux (Cowardly Lion) et l'Homme de fer (Tin Woodman), nouveaux héros de collaboration pas encore dans les données du site. Dates relevées sur un site de suivi, non confirmées."
+  }
+ },
+ {
+  "id": "2026-12-24-harvest-invocation",
+  "name": "Harvest Invocation: Scarecrow (collab)",
+  "start": "2026-12-24",
+  "end": "2027-01-10",
+  "pools": [
+   "spirits",
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Wonderful Wizard of Oz collaboration (announced officially on 16 December). Featured hero: Scarecrow, a new collab hero not yet in the site's data. Dates are from a tracker and not confirmed.",
+   "fr": "Collaboration Le Magicien d'Oz (annoncée officiellement le 16 décembre). Héros mis en avant : l'Épouvantail (Scarecrow), nouveau héros de collaboration pas encore dans les données du site. Dates relevées sur un site de suivi, non confirmées."
+  }
+ },
+ {
+  "id": "2026-12-18-special-divine-summoning",
+  "name": "Special Divine Summoning: Elowyn & Clarissa",
+  "start": "2026-12-18",
+  "end": "2026-12-21",
+  "pools": [
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "elowyn",
+   "clarissa"
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "The tracker lists this 4-day banner as Spirits and Divine together; Divine only has legendaries, so it is entered here as the Divine banner. Check in game.",
+   "fr": "Le site de suivi présente cette bannière de 4 jours comme Esprits et Divine à la fois ; la Divine ne contient que des légendaires, elle est donc notée ici comme bannière Divine. À vérifier en jeu."
+  }
+ },
+ {
+  "id": "2026-12-18-special-invocation-of-spirits",
+  "name": "Special Invocation of Spirits: Elowyn & Clarissa",
+  "start": "2026-12-18",
+  "end": "2026-12-20",
+  "pools": [
+   "spirits"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "elowyn",
+   "clarissa",
+   "gluttony",
+   "ai",
+   "selkath"
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/"
+ },
+ {
+  "id": "2026-12-18-crazy-invocation-of-spirits-divine-summoning",
+  "name": "Crazy Invocation of Spirits & Divine Summoning",
+  "start": "2026-12-18",
+  "end": "2026-12-20",
+  "pools": [
+   "crazy"
+  ],
+  "rate": "2x",
+  "heroes": [],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "No featured hero: twice the usual legendary rate, on both Invocation of Spirits and Divine Summoning.",
+   "fr": "Pas de héros mis en avant : taux de légendaire doublé, sur l'invocation des esprits comme sur l'invocation divine."
+  }
+ },
+ {
+  "id": "2026-12-12-ezareth-su-yue",
+  "name": "Ancient Summoning: Ezareth & Su Yue",
+  "start": "2026-12-12",
+  "end": "2026-12-14",
+  "pools": [
+   "ancient"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "ezareth",
+   "su-yue"
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Another tracker shows a Special Ancient Summoning from 11 December: the start date may be a day earlier.",
+   "fr": "Un autre site de suivi indique une Invocation ancestrale spéciale dès le 11 décembre : elle a peut-être commencé un jour plus tôt."
+  }
+ },
+ {
+  "id": "2026-12-11-ratcher-velisse",
+  "name": "Ratcher & Velisse",
+  "start": "2026-12-11",
+  "end": "2026-12-14",
+  "pools": [
+   "spirits",
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "velisse"
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Also featured: Ratcher, a new hero revealed on 6 December, not yet in the site's data.",
+   "fr": "Aussi mis en avant : Ratcher, nouveau héros dévoilé le 6 décembre, pas encore dans les données du site."
+  }
+ },
+ {
+  "id": "2026-12-04-janus-grismore-violetta-vane",
+  "name": "Special Summoning: Janus Grismore & Violetta Vane",
+  "start": "2026-12-04",
+  "end": "2026-12-06",
+  "pools": [
+   "spirits",
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "janus-grismore",
+   "violetta-vane",
+   "aveline",
+   "azzoth",
+   "idril"
+  ],
+  "source": "https://gachafeed.moe/wor/codes/"
+ },
+ {
   "id": "2026-11-27-gretchen",
   "name": "Ancient Summoning: Gretchen & Melisara",
   "start": "2026-11-27",
