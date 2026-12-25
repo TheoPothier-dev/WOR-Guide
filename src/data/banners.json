@@ -1,5 +1,76 @@
 [
  {
+  "id": "2027-01-01-matrons-lucky-pick",
+  "name": "Matron's Lucky Pick: Gillian Selmere",
+  "start": "2027-01-01",
+  "end": "2027-01-10",
+  "pools": [
+   "spirits",
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [
+   {
+    "name": "Gillian Selmere",
+    "rarity": "legendary",
+    "class": "healer",
+    "advice": "unrated",
+    "note": {
+     "en": "Grey Blades healer (magic damage, AoE heals, team protection). Not in the site's game data yet, no rating.",
+     "fr": "Soigneuse des Grey Blades (dégâts magiques, soins de zone, protection d'équipe). Pas encore dans les données du site, pas de note."
+    }
+   }
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Dates are from a tracker and not confirmed. The tracker lists Invocation of Spirits and Divine Summoning together: check in game which pool it uses.",
+   "fr": "Dates issues d'un site de suivi, non confirmées. Le site indique Invocation des esprits et Invocation divine ensemble : vérifiez en jeu sur quel type d'invocation elle tombe."
+  }
+ },
+ {
+  "id": "2027-01-01-sythra-athudo",
+  "name": "Ancient Summoning: Sythra & Athudo",
+  "start": "2027-01-01",
+  "end": "2027-01-04",
+  "pools": [
+   "ancient"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "sythra",
+   {
+    "name": "Athudo",
+    "rarity": "legendary",
+    "class": "defender",
+    "advice": "unrated",
+    "note": {
+     "en": "Defender of The Unnamable: physical AoE damage, durability and team protection. Not in the site's game data yet, no rating.",
+     "fr": "Défenseur de L'Innommable : dégâts physiques de zone, robustesse et protection d'équipe. Pas encore dans les données du site, pas de note."
+    }
+   }
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Dates are from a tracker and not confirmed.",
+   "fr": "Dates issues d'un site de suivi, non confirmées."
+  }
+ },
+ {
+  "id": "2027-01-01-nascent-divine-summoning",
+  "name": "Nascent Divine Summoning",
+  "start": "2027-01-01",
+  "end": "2027-01-04",
+  "pools": [
+   "divine"
+  ],
+  "heroes": [],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "No featured hero: the first legendary you summon is one you don't own yet.",
+   "fr": "Pas de héros mis en avant : le premier légendaire obtenu est un héros que vous n'avez pas encore."
+  }
+ },
+ {
   "id": "2026-12-26-ozbound-ancient-summoning",
   "name": "Ozbound Ancient Summoning: Dorothy Gale (collab)",
   "start": "2026-12-26",
