@@ -1,5 +1,58 @@
 [
  {
+  "id": "2027-01-09-ardea-elddr",
+  "name": "Ancient Summoning: Ardea & Elddr",
+  "start": "2027-01-09",
+  "end": "2027-01-11",
+  "pools": [
+   "ancient"
+  ],
+  "rate": "20x",
+  "heroes": [
+   "ardea",
+   "elddr"
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Dates are from a tracker and not confirmed.",
+   "fr": "Dates issues d'un site de suivi, non confirmées."
+  }
+ },
+ {
+  "id": "2027-01-08-rorkesh-corven",
+  "name": "Time-Limited Summoning: Rorkesh & Corven",
+  "start": "2027-01-08",
+  "end": "2027-01-10",
+  "pools": [
+   "divine"
+  ],
+  "rate": "20x",
+  "heroes": [
+   {
+    "name": "Rorkesh",
+    "rarity": "legendary",
+    "class": "marksman",
+    "advice": "team",
+    "note": {
+     "en": "Grey Blades Sync support and secondary DPS: strong in that team, weaker on his own.",
+     "fr": "Soutien Sync et DPS secondaire des Grey Blades : fort dans cette équipe, moins seul."
+    }
+   },
+   {
+    "id": "corven",
+    "note": {
+     "en": "Recently reworked into a Grey Blades hero; the rework is not well tested yet.",
+     "fr": "Récemment retravaillé pour rejoindre les Grey Blades ; la refonte n'est pas encore bien testée."
+    }
+   }
+  ],
+  "source": "https://prospector.gg/upcoming-hero-banners/",
+  "note": {
+   "en": "Dates are from a tracker and not confirmed. The tracker lists Invocation of Spirits and Divine Summoning together; both heroes are legendary and their October banner was a Divine one, so it is entered as Divine: check in game.",
+   "fr": "Dates issues d'un site de suivi, non confirmées. Le site indique Invocation des esprits et Invocation divine ensemble ; les deux héros sont légendaires et leur bannière d'octobre était divine, elle est donc classée en divine : à vérifier en jeu."
+  }
+ },
+ {
   "id": "2027-01-01-matrons-lucky-pick",
   "name": "Matron's Lucky Pick: Gillian Selmere",
   "start": "2027-01-01",
@@ -96,7 +149,9 @@
    "divine"
   ],
   "rate": "20x",
-  "heroes": [],
+  "heroes": [
+   "maul"
+  ],
   "source": "https://prospector.gg/upcoming-hero-banners/",
   "note": {
    "en": "Wonderful Wizard of Oz collaboration (announced officially on 16 December). Featured heroes: Cowardly Lion and Tin Woodman, new collab heroes not yet in the site's data. Dates are from a tracker and not confirmed.",
@@ -113,7 +168,9 @@
    "divine"
   ],
   "rate": "20x",
-  "heroes": [],
+  "heroes": [
+   "xasny"
+  ],
   "source": "https://prospector.gg/upcoming-hero-banners/",
   "note": {
    "en": "Wonderful Wizard of Oz collaboration (announced officially on 16 December). Featured hero: Scarecrow, a new collab hero not yet in the site's data. Dates are from a tracker and not confirmed.",
